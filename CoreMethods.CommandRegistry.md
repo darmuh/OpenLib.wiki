@@ -7,7 +7,7 @@ The below documentation has been created to assist other mod developers who may 
  - `InitListing(ref MainListing listingName)`
 	- Use this to initialize your own MainListing, if you are not going to use the defaultListing.
 	- example usage from darmuhsTerminalStuff:
-	```		ConfigSettings.TerminalStuffBools = new();
+	``` ConfigSettings.TerminalStuffBools = new();
             ConfigSettings.TerminalStuffMain = new();
 
             InitListing(ref ConfigSettings.TerminalStuffMain);
@@ -31,12 +31,12 @@ The below documentation has been created to assist other mod developers who may 
  - Below are some examples from darmuhsTerminalStuff of commands that use the default vs terminalStuff using it's own.
 	- defaultListing/defaultManaged example:
 	```
-			terminalAlwaysOn = MakeBool(Plugin.instance.Config, "Comfort Commands (On/Off)", "terminalAlwaysOn", true, $"Command to toggle Always-On Display");
-            AddManagedBool(terminalAlwaysOn, defaultManaged, false, "COMFORT", alwaysOnKeywords, MoreCommands.AlwaysOnDisplay);	
+	terminalAlwaysOn = MakeBool(Plugin.instance.Config, "Comfort Commands (On/Off)", "terminalAlwaysOn", true, $"Command to toggle Always-On Display");
+	AddManagedBool(terminalAlwaysOn, defaultManaged, false, "COMFORT", alwaysOnKeywords, MoreCommands.AlwaysOnDisplay);	
 	```
 	- custom listing/managed:
 	```
-			terminalCams = MakeBool(Plugin.instance.Config, "Extras Commands (On/Off)", "terminalCams", true, "Command to toggle displaying cameras in terminal");
-            AddManagedBool(terminalCams, TerminalStuffBools, false, "EXTRAS", camsKeywords, ViewCommands.TermCamsEvent, 0, true, null, null, "", "", "cams", 1, "ViewInsideShipCam 1");
+	terminalCams = MakeBool(Plugin.instance.Config, "Extras Commands (On/Off)", "terminalCams", true, "Command to toggle displaying cameras in terminal");
+	AddManagedBool(terminalCams, TerminalStuffBools, false, "EXTRAS", camsKeywords, ViewCommands.TermCamsEvent, 0, true, null, null, "", "", "cams", 1, "ViewInsideShipCam 1");
 	```
 	- TerminalStuff uses a custom listing/managed for cams views to allow for additional logic that handles syncing view nodes between players.
