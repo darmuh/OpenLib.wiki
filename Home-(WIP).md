@@ -3,4 +3,4 @@ The below documentation has been created to assist other mod developers who may 
 ***
 ## CoreMethods
 
- - [https://github.com/darmuh/OpenLib/wiki/AddingThings-(WIP)](AddingThings)
+ - [https://github.com/darmuh/OpenLib/wiki/AddingThings](AddingThings)
